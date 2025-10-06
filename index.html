@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My PC Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-desktop"></i>
+                <span>My PC</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#specs" class="nav-link">Specifications</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#performance" class="nav-link">Performance</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">My Custom PC Build</h1>
+                <p class="hero-subtitle">A high-performance gaming and productivity machine built with precision and
+                    care</p>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">RTX 4060 Ti</span>
+                        <span class="stat-label">Graphics</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">64GB</span>
+                        <span class="stat-label">RAM</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">4TB</span>
+                        <span class="stat-label">Storage</span>
+                    </div>
+                </div>
+                <button class="cta-button" onclick="scrollToSection('specs')">
+                    <span>View Specifications</span>
+                    <i class="fas fa-arrow-down"></i>
+                </button>
+            </div>
+            <div class="hero-image">
+                <img src="assets/case.png" alt="PC Case" class="case-image">
+                <div class="orbit">
+                    <div class="orbit-item" style="--radius: 300px; --delay: 0s; --duration: 28s;">
+                        <img src="assets/cpu.jpg" alt="CPU">
+                        <span class="orbit-label">CPU</span>
+                    </div>
+                    <div class="orbit-item" style="--radius: 300px; --delay: -4.5s; --duration: 28s;">
+                        <img src="assets/gpu.jpg" alt="GPU">
+                        <span class="orbit-label">GPU</span>
+                    </div>
+                    <div class="orbit-item" style="--radius: 300px; --delay: -9s; --duration: 28s;">
+                        <img src="assets/motherboard.webp" alt="Motherboard">
+                        <span class="orbit-label">Motherboard</span>
+                    </div>
+                    <div class="orbit-item" style="--radius: 300px; --delay: -13.5s; --duration: 28s;">
+                        <img src="assets/ram.jpg" alt="RAM">
+                        <span class="orbit-label">RAM</span>
+                    </div>
+                    <div class="orbit-item" style="--radius: 300px; --delay: -18s; --duration: 28s;">
+                        <img src="assets/ssd.png" alt="SSD">
+                        <span class="orbit-label">SSD</span>
+                    </div>
+                    <div class="orbit-item" style="--radius: 300px; --delay: -22.5s; --duration: 28s;">
+                        <img src="assets/cpu-cooler.png" alt="CPU Cooler">
+                        <span class="orbit-label">Cooler</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Specifications Section -->
+        <section id="specs" class="specs">
+            <div class="container">
+                <h2 class="section-title">System Specifications</h2>
+                <div class="specs-grid">
+                    <div class="spec-card">
+                        <div class="spec-icon">
+                            <i class="fas fa-microchip"></i>
+                        </div>
+                        <h3>Processor</h3>
+                        <p>AMD Ryzen 7 7800X3D</p>
+                        <span class="spec-detail">8 cores, 16 threads, 4.2 GHz</span>
+                    </div>
+                    <div class="spec-card">
+                        <div class="spec-icon">
+                            <i class="fas fa-memory"></i>
+                        </div>
+                        <h3>Memory</h3>
+                        <p>64GB DDR5-6000</p>
+                        <span class="spec-detail">G.Skill Trident Z5 CL32</span>
+                    </div>
+                    <div class="spec-card">
+                        <div class="spec-icon">
+                            <i class="fas fa-gamepad"></i>
+                        </div>
+                        <h3>Graphics</h3>
+                        <p>Yeston Sakura RTX 4060 Ti</p>
+                        <span class="spec-detail">16GB GDDR6 White Edition</span>
+                    </div>
+                    <div class="spec-card">
+                        <div class="spec-icon">
+                            <i class="fas fa-hdd"></i>
+                        </div>
+                        <h3>Storage</h3>
+                        <p>4TB NVMe SSD</p>
+                        <span class="spec-detail">WD_BLACK SN850P</span>
+                    </div>
+                    <div class="spec-card">
+                        <div class="spec-icon">
+                            <i class="fas fa-microchip"></i>
+                        </div>
+                        <h3>Motherboard</h3>
+                        <p>ASUS ROG STRIX B850</p>
+                        <span class="spec-detail">AM5, DDR5, PCIe 5.0</span>
+                    </div>
+                    <div class="spec-card">
+                        <div class="spec-icon">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <h3>Power Supply</h3>
+                        <p>750W 80+ Gold</p>
+                        <span class="spec-detail">PC Cooler YN750 Modular</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="gallery">
+            <div class="container">
+                <h2 class="section-title">Component Gallery</h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item" data-component="CPU">
+                        <img src="assets/cpu.jpg" alt="CPU">
+                        <div class="gallery-overlay">
+                            <h3>AMD Ryzen 7 7800X3D</h3>
+                            <p>Gaming-focused processor with 3D V-Cache technology</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-component="GPU">
+                        <img src="assets/gpu.jpg" alt="Graphics Card">
+                        <div class="gallery-overlay">
+                            <h3>Yeston Sakura RTX 4060 Ti</h3>
+                            <p>Beautiful white edition with 16GB VRAM</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-component="Motherboard">
+                        <img src="assets/motherboard.webp" alt="Motherboard">
+                        <div class="gallery-overlay">
+                            <h3>ASUS ROG STRIX B850</h3>
+                            <p>Premium AM5 motherboard with advanced features</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-component="RAM">
+                        <img src="assets/ram.jpg" alt="RAM">
+                        <div class="gallery-overlay">
+                            <h3>64GB DDR5-6000</h3>
+                            <p>G.Skill Trident Z5 high-speed memory</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-component="Storage">
+                        <img src="assets/ssd.png" alt="SSD">
+                        <div class="gallery-overlay">
+                            <h3>4TB WD_BLACK SN850P</h3>
+                            <p>Ultra-fast NVMe storage for games and applications</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-component="Cooler">
+                        <img src="assets/cpu-cooler.png" alt="CPU Cooler">
+                        <div class="gallery-overlay">
+                            <h3>Cooler Master Elite Water 360mm</h3>
+                            <p>White liquid cooling for optimal performance</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-component="PSU">
+                        <img src="assets/power-supply.jpg" alt="Power Supply">
+                        <div class="gallery-overlay">
+                            <h3>PC Cooler YN750 750W</h3>
+                            <p>80+ Gold fully modular power supply</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-component="OS">
+                        <img src="assets/os.jpg" alt="Operating System">
+                        <div class="gallery-overlay">
+                            <h3>Windows 11 Home</h3>
+                            <p>Latest operating system for optimal performance</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Performance Section -->
+        <section id="performance" class="performance">
+            <div class="container">
+                <h2 class="section-title">Performance Metrics</h2>
+                <div class="performance-grid">
+                    <div class="performance-card">
+                        <div class="performance-header">
+                            <h3>Gaming Performance</h3>
+                            <i class="fas fa-gamepad"></i>
+                        </div>
+                        <div class="performance-metrics">
+                            <div class="metric">
+                                <span class="metric-label">4K Gaming</span>
+                                <span class="metric-value">120+ FPS</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-label">1440p Gaming</span>
+                                <span class="metric-value">200+ FPS</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-label">Ray Tracing</span>
+                                <span class="metric-value">Enabled</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="performance-card">
+                        <div class="performance-header">
+                            <h3>Content Creation</h3>
+                            <i class="fas fa-video"></i>
+                        </div>
+                        <div class="performance-metrics">
+                            <div class="metric">
+                                <span class="metric-label">4K Video Editing</span>
+                                <span class="metric-value">Real-time</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-label">3D Rendering</span>
+                                <span class="metric-value">GPU Accelerated</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-label">Streaming</span>
+                                <span class="metric-value">4K 60fps</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="performance-card">
+                        <div class="performance-header">
+                            <h3>System Benchmarks</h3>
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <div class="performance-metrics">
+                            <div class="metric">
+                                <span class="metric-label">Cinebench R23</span>
+                                <span class="metric-value">38,000+</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-label">3DMark Time Spy</span>
+                                <span class="metric-value">25,000+</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-label">Boot Time</span>
+                                <span class="metric-value">8 seconds</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>My PC Build</h3>
+                    <p>A showcase of high-performance computing components assembled with precision and passion.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#specs">Specifications</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#performance">Performance</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Components</h4>
+                    <ul>
+                        <li>AMD Ryzen 7 7800X3D</li>
+                        <li>Yeston Sakura RTX 4060 Ti</li>
+                        <li>64GB DDR5-6000 RAM</li>
+                        <li>4TB WD_BLACK SN850P SSD</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 My PC Portfolio. Built with passion for technology.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
